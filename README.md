@@ -6,9 +6,9 @@ Solución en Python a los 3 ejercicios del desafío técnico de Clever Cloud.
 
 ```
 .
-├── digits_sum.py          # Ejercicio 1: Suma de dígitos
-├── palindrome_checker.py  # Ejercicio 2: Palíndromos
-├── integer_sort.py        # Ejercicio 3: Ordenamiento
+├── Suma de dígitos.py     # Ejercicio 1
+├── Palíndromos.py         # Ejercicio 2
+├── Ordenamiento.py        # Ejercicio 3
 └── README.md
 ```
 
@@ -20,9 +20,9 @@ sus propios casos de prueba de ejemplo.
 Requiere Python 3.8+ (no se necesitan librerías externas).
 
 ```bash
-python3 digits_sum.py
-python3 palindrome_checker.py
-python3 integer_sort.py
+python3 Suma de dígitos.py
+python3 Palíndromos.py  
+python3 README.md
 ```
 
 O bien, desde Visual Studio Code: clic derecho sobre el archivo y
@@ -52,8 +52,6 @@ selecciona **"Run Python File in Terminal"**.
 - **Complejidad temporal:** O(n log n) en el mejor, promedio y peor caso.
 - **Complejidad espacial:** O(n), por las listas auxiliares usadas durante la mezcla.
 - La función **no modifica** la lista original recibida como argumento.
-
-## Buenas prácticas aplicadas
 
 - Nombres descriptivos de variables y funciones (sin usar `x`, `y`, `z`, etc.).
 - Docstrings en cada función explicando propósito, argumentos y retorno.
