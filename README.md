@@ -1,4 +1,4 @@
-# Clever Internship — Desafío inicial
+#  Desafío Clever Internship
 
 Solución en Python a los 3 ejercicios del desafío técnico de Clever Cloud.
 
